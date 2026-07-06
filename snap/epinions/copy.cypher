@@ -1,2 +1,2 @@
-COPY N FROM "dataset/snap/epinions/nodes.csv";
-COPY R FROM "dataset/snap/epinions/edges.csv";
+COPY N FROM "modules/dataset/snap/epinions/nodes.csv";
+COPY R FROM "modules/dataset/snap/epinions/edges.csv";

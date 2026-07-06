@@ -1,1 +1,1 @@
-COPY person FROM "dataset/copy-node-property-test/vPerson.csv"
+COPY person FROM "modules/dataset/copy-node-property-test/vPerson.csv"

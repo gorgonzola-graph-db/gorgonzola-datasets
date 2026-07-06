@@ -1,1 +1,1 @@
-COPY person FROM "dataset/node-insertion-deletion-tests/string-pk/vPerson.csv"
+COPY person FROM "modules/dataset/node-insertion-deletion-tests/string-pk/vPerson.csv"

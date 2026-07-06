@@ -1,2 +1,2 @@
-COPY `nodes` (`id`) FROM "dataset/snap/bitcoin-otc/nodes.csv" ;
-COPY `edges` (`rating`,`time`) FROM "dataset/snap/bitcoin-otc/edges.csv" ;
+COPY `nodes` (`id`) FROM "modules/dataset/snap/bitcoin-otc/nodes.csv" ;
+COPY `edges` (`rating`,`time`) FROM "modules/dataset/snap/bitcoin-otc/edges.csv" ;

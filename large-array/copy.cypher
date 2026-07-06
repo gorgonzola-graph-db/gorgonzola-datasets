@@ -1,1 +1,1 @@
-COPY person FROM "dataset/large-array/large_array.parquet";
+COPY person FROM "modules/dataset/large-array/large_array.parquet";

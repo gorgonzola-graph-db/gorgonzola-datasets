@@ -1,1 +1,1 @@
-COPY person FROM "dataset/empty-db/vPerson.csv"
+COPY person FROM "modules/dataset/empty-db/vPerson.csv"
